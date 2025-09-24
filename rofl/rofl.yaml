@@ -1,0 +1,14 @@
+
+# ROFL demo config (placeholder)
+# In a real deployment, configure ROFL runtime, on-chain registration and secrets.
+
+rofl:
+  name: privpay-rofl
+  description: "ROFL module for KYC hash verification and selective disclosure"
+  api:
+    - path: /kyc/register
+      method: POST
+      description: "Register user's KYC hash (off-chain)"
+    - path: /kyc/request-disclosure
+      method: POST
+      description: "Request a disclosure to decrypt a user's KYC blob with proper authorization"
